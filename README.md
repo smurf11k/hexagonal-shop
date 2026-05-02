@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 # HexagonalShop — Hexagonal Architecture + CQRS + MediatR
 
 A sample .NET 8 project demonstrating **Hexagonal Architecture** (Ports & Adapters)
